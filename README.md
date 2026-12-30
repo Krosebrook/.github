@@ -1,10 +1,18 @@
-# Krosebrook default community health files
+# Account-wide safety and contribution standards
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-026BD2)](LICENSE)
 
-Public governance defaults inherited automatically across `Krosebrook/*` repositories that do not define their own local overrides.
+This special repository holds the shared safety policy, contribution guide, and issue templates that apply automatically across all public `Krosebrook` repositories.
 
-## Inherited files
+## What this sets across every repo
+
+- How to report a security issue privately ([`SECURITY.md`](SECURITY.md))
+- How to ask for help or report a bug ([`SUPPORT.md`](SUPPORT.md) and [`ISSUE_TEMPLATE/`](ISSUE_TEMPLATE/config.yml))
+- Community behavior standards ([`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md))
+
+## Under the hood (for developers)
+
+GitHub inherits these files automatically whenever an individual `Krosebrook/*` repository does not define its own local override:
 
 | File | Scope |
 | --- | --- |
