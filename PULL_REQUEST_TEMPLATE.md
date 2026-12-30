@@ -5,7 +5,7 @@
 ## Linked trackers (use full URLs)
 
 - GitHub: `Closes #<number>` (or `N/A`)
-- Linear: `Fixes https://linear.app/abstrekkt/issue/ABS-XX` or `Fixes https://linear.app/flashfusionco/issue/ABS-XX` (use the full workspace URL, never bare `ABS-XX`)
+- Linear: `Fixes https://linear.app/<workspace>/issue/<TEAM-XX>` (use the full workspace URL, never a bare issue key; or `N/A`)
 - Notion `Tasks`: <!-- Task ID / URL, or N/A -->
 
 ## Verification evidence
